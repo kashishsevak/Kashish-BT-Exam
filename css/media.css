@@ -1,6 +1,6 @@
 /* lg  */
-@media(min-width:992px){
-    .introduction{
+@media(min-width:992px) {
+    .introduction {
         transform: translateY(120px);
     }
 }

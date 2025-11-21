@@ -66,4 +66,16 @@
   width: 200vw;
   border-radius: 350px;
 }
+
 /* hero section end */
+
+
+/* about-us section start */
+.testimonials .carousel-indicators [data-bs-target]
+{
+  background-color: #ea4020;
+  width: 12px;
+  height: 12px;
+  transform: translate(0,50px);
+}
+/* about-us section end*/
