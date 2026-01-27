@@ -79,3 +79,17 @@
   transform: translate(0,50px);
 }
 /* about-us section end*/
+
+/* topBtn */
+#btnTop .btn{
+  color: #ea4020;
+}
+
+#btnTop .btn{
+  border: 1px solid #ea4020;
+}
+
+#btnTop .btn:hover{
+  background-color: #ea4020;
+  color: #fff;
+}
